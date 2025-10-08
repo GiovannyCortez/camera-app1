@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cámara iPhone Style</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="camera-container">
+    <video id="camera" autoplay playsinline></video>
+
+    <div class="top-bar">
+      <span class="mode-indicator">NORMAL</span>
+      <div class="icons">
+        <span>🔋100%</span>
+      </div>
+    </div>
+
+    <div class="radial">
+      <button class="mode" data-mode="normal">📸</button>
+      <button class="mode" data-mode="retrato">👤</button>
+      <button class="mode" data-mode="noche">🌙</button>
+      <button class="mode" data-mode="macro">🔍</button>
+      <button class="mode" data-mode="comida">🍔</button>
+      <button class="mode" data-mode="deporte">🏃</button>
+    </div>
+
+    <button class="shutter"></button>
+
+    <div class="thumbnail-container">
+      <img id="thumbnail" src="" alt="Miniatura" />
+    </div>
+  </div>
+
+  <!-- Modal para ver la foto en grande -->
+  <div class="photo-viewer" id="photoViewer">
+    <img id="fullPhoto" src="" alt="Foto completa">
+  </div>
+
+  <script src="js/modes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
